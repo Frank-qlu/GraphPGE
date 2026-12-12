@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+results/
+external/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.npz
+*.log

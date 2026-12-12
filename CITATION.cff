@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use GraphPGE, please cite the associated manuscript and the original methods listed in README.md."
+title: "GraphPGE: a gene-centric edge-biased graph transformer for cCRE-based gene expression prediction"
+version: 0.1.0
+authors:
+  - family-names: Li
+    given-names: Zhipeng
+  - family-names: Zhang
+    given-names: Qinhu
+  - family-names: Wang
+    given-names: Jindi
+  - family-names: Xin
+    given-names: Meng
+  - family-names: Huang
+    given-names: De-Shuang
+repository-code: "https://github.com/Frank-qlu/GraphPGE"
+license: MIT
